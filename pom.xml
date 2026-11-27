@@ -28,6 +28,18 @@ kubectl scale deployment nginx --replicas=4
 kubectl expose deployment nginx --port=80 --target-port=80
 
 kubectl port-forward service/nginx 7070:80
+  # Create a local Kubernetes cluster using Docker
+minikube start --driver=docker
+
+# Create the NGINX deployment and scale it to four replicas
+minikube kubectl -- create deployment nginx --image=nginx
+minikube kubectl -- scale deployment nginx --replicas=4
+
+# Create a service for the deployment
+minikube kubectl -- expose deployment nginx --port=80 --target-port=80
+
+# Forward local port 7070 to NGINX's port 80
+minikube kubectl -- port-forward service/nginx 7070:80
   <dependencies>
     <dependency>
       <groupId>junit</groupId>
