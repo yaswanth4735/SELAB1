@@ -1,3 +1,4 @@
+
 <?xml version="1.0" encoding="UTF-8"?>
 
 <project xmlns="http://maven.apache.org/POM/4.0.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
@@ -8,6 +9,8 @@
   <artifactId>online-food-delivery</artifactId>
   <version>0.0.1-SNAPSHOT</version>
   <packaging>war</packaging>
+  Run the tomcat server and nginx multi containers by using docker compose and expose the tomcat at port 9090 and nginx at port 6060.write down the YAML file for this
+  using minikube to deploy a nginx application scale the nginx applicaiton to 4 replicas expose the application to the web server at port 7070
 
   <name>online-food-delivery Maven Webapp</name>
   <!-- FIXME change it to the project's website -->
