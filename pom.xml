@@ -54,6 +54,16 @@ minikube kubectl -- port-forward service/nginx 7070:80
     <scope>provided</scope>
 </dependency>
   </dependencies>
+  services:
+  tomcat:
+    image: tomcat:latest
+    ports:
+      - "9090:8080"
+
+  nginx:
+    image: nginx:latest
+    ports:
+      - "6060:80"
 
   <build>
     <finalName>online-food-delivery</finalName>
