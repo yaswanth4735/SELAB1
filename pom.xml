@@ -119,3 +119,23 @@ docker rm -f mycontainer
 :: 15. Remove image
 docker rmi nginx
 ```
+minikube start/minikube start --driver=docker
+
+kubectl create deployment mynginx --image=nginx
+
+kubectl expose deployment mynginx --type=NodePort --port=80 --target-port=80
+
+kubectl scale deployment mynginx --replicas=4
+
+minikube dashboard
+
+kubectl get deployments
+
+kubectl get pods
+
+kubectl get services
+
+kubectl delete deployment mynginx
+
+kubectl delete service mynginx
+
