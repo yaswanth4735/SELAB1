@@ -72,3 +72,50 @@
   </build>
 </project>
 https://github.com/hacker-SE/Hack.git
+```cmd
+:: 1. Check Docker installation
+docker --version
+docker info
+
+:: 2. Download an image
+docker pull nginx
+
+:: 3. View images
+docker images
+
+:: 4. Create and run a container
+docker run -d --name mycontainer -p 8080:80 nginx
+
+:: 5. View running containers
+docker ps
+
+:: 6. View all containers
+docker ps -a
+
+:: 7. Access application in browser
+http://localhost:8080
+
+:: 8. View container logs
+docker logs mycontainer
+
+:: 9. Enter container
+docker exec -it mycontainer /bin/sh
+
+:: 10. Exit container
+exit
+
+:: 11. Stop container
+docker stop mycontainer
+
+:: 12. Start container
+docker start mycontainer
+
+:: 13. Restart container
+docker restart mycontainer
+
+:: 14. Remove container
+docker rm -f mycontainer
+
+:: 15. Remove image
+docker rmi nginx
+```
